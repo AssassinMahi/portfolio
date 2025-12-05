@@ -1,0 +1,28 @@
+.nav-color {
+    /* background-color: aquamarine; */
+    /* background-color: rgba(24, 40, 35, 0.938); */
+    height: 70px;
+}
+
+.banner {
+    /* margin-top: 200px; */
+    /* height: 500px; */
+    background-color: beige;
+}
+
+.big_talk {
+    font-size: 50px;
+    width: 50%;
+}
+
+.img {
+    height: 500px;
+}
+
+.container {
+    background-color: lightgray;
+}
+
+/* .footer-text {
+    color: white;
+} */

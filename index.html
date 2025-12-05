@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <meta http-equiv="X-UA-Compatible" content="ie=edge"> -->
+    <title>Portfolio</title>
+
+    <!-- links here -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <!-- font awesome cdn for icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-dark bg-dark nav-color">
+            <div class="mx-auto">
+                <p class="d-flex fs-5 fw-bold pt-2 justify-content-center align-items-center" style="color:aliceblue">
+                    WELCOME</p>
+            </div>
+            <!-- Hamburger button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu items -->
+            <div class="collapse navbar-collapse bg-dark p-4" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.linkedln.com"><i class="fa-brands fa-linkedin fa-2x me-4"
+                                style="color:aliceblue"></i></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.behance.com"><i
+                                class="fa-brands fa-square-behance fa-2x me-4" style="color:aliceblue"></i></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.github.com"><i class="fa-brands fa-github fa-2x me-4"
+                                style="color:aliceblue"></i></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Pricing</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+
+        <!-- banner -->
+        <div class="banner row align-items-center justify-content-between">
+            <div class="left-title col-lg-7 col-sm-12">
+                <p class="big_talk m-0 fw-bold p-5">A. R. M. MAHMUDUL HASAN MAHI</p>
+                <p class="m-0 p-5 fs-3">Game dev || Programmer || Graphic Designer || Video Editor</p>
+            </div>
+            <div class="col-lg-5 col-sm-12">
+                <img class="img img-fluid" src="images/Adobe Express - file.png" alt="">
+            </div>
+        </div>
+
+    </header>
+
+    <!-- portfolio section -->
+    <div class="portfolio">
+        <h2 class="d-flex fs-1 mp-3 p-5 justify-content-center">Portfolio</h2>
+    </div>
+
+    <!-- niches of portfolios -->
+    <div class="row">
+        <div class="col-lg-3 col-sm-7 d-flex justify-content-center">
+            <div class="card" style="width: 18rem;">
+                <img src="images/mahi1-removebg-preview.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Game dev</h5>
+                    <p class="card-text">Get a look inside the indie dev</p>
+                    <a href="#" class="btn btn-primary bg-dark bg-gradient">Unity</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 col-sm-7 d-flex justify-content-center">
+            <div class="card" style="width: 50rem;">
+                <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/may-day-renew2.png" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/REG-STARTS.png" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+                <!-- <img src="images/mahi1-removebg-preview.png" class="card-img-top" alt="..."> -->
+                <div class="card-body">
+                    <h5 class="card-title">Graphic Design</h5>
+                    <p class="card-text">Look at some of the previous works</p>
+                    <a href="#" class="btn btn-primary bg-dark bg-gradient">Behance</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-sm-7 d-flex justify-content-center">
+            <div class="card" style="width: 18rem;">
+                <img src="images/mahi1-removebg-preview.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Programming</h5>
+                    <p class="card-text">Have a look on my Github</p>
+                    <a href="#" class="btn btn-primary bg-dark bg-gradient">Github</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <!-- education section -->
+    <div class="d-flex justify-content-center m-5">
+        <h1>Education</h1>
+    </div>
+    <div class="container my-5">
+        <div class="row align-items-center">
+
+            <!-- IUT -->
+            <div class="col-md-6 col-sm-12">
+                <h4>Islamic University of Technology</h4>
+                <p>Bachelor of Science in Civil & Environmental Engineering</p>
+                <p>2022 – Present</p>
+            </div>
+
+            <!-- Google Map -->
+            <div class="col-md-6 col-sm-12">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3646.3486939324375!2d90.37438908017863!3d23.94810682583487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c4abf8334fb1%3A0xbb003124c3dedc91!2z4KaH4Ka44Kay4Ka-4Kau4Ka_4KaVIOCmh-CmieCmqOCmv-CmreCmvuCmsOCnjeCmuOCmv-Cmn-CmvyDgpoXgpqwg4Kaf4KeH4KaV4Kao4KeL4Kay4Kac4Ka_!5e0!3m2!1sbn!2sbd!4v1764968751443!5m2!1sbn!2sbd"
+                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <div class="row align-items-center">
+
+            <!-- Google Map -->
+            <div class="col-md-6 col-sm-12">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3646.3486939324375!2d90.37438908017863!3d23.94810682583487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c4abf8334fb1%3A0xbb003124c3dedc91!2z4KaH4Ka44Kay4Ka-4Kau4Ka_4KaVIOCmh-CmieCmqOCmv-CmreCmvuCmsOCnjeCmuOCmv-Cmn-CmvyDgpoXgpqwg4Kaf4KeH4KaV4Kao4KeL4Kay4Kac4Ka_!5e0!3m2!1sbn!2sbd!4v1764968751443!5m2!1sbn!2sbd"
+                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+
+            <!-- IUT -->
+            <div class="col-md-6 col-sm-12">
+                <h4>Phitron</h4>
+                <p>CSE fundamentals</p>
+                <p>2023 - 2025</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- sent message form -->
+    <h1 class="d-flex justify-content-center">Contact Meeee</h1>
+    <div class="container">
+        <form action="">
+            <div class="mx-5">
+                <label for="exampleFormControlInput1" class="form-label mt-3">Email address</label>
+                <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+            </div>
+            <div class="mx-5">
+                <label for="exampleFormControlTextarea1" class="form-label mt-3">Example textarea</label>
+                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn bg-dark bg-gradient text-white mx-5 my-3">Submit</button>
+        </form>
+    </div>
+
+
+
+    <footer>
+        <div class="bg-dark bg-gradient mt-3">
+            <div class="d-flex justify-content-center">
+                <p style="color:white">
+                    Copyrights @
+                    A. R. M. Mahmudul Hasan Mahi
+                </p>
+            </div>
+            <div class="d-flex justify-content-center">
+                <p>
+                    <a href="https://www.behance.com"><i class="fa-brands fa-square-behance fa-2x me-4"
+                            style="color:aliceblue"></i></a>
+                    <a href="https://www.github.com"><i class="fa-brands fa-github fa-2x me-4"
+                            style="color:aliceblue"></i></a>
+                    <a href="https://www.linkedln.com"><i class="fa-brands fa-linkedin fa-2x me-4"
+                            style="color:aliceblue"></i></a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
